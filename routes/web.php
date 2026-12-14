@@ -56,3 +56,8 @@ Route::middleware('auth')->group(function () {
         Route::delete('/pesanan/{id}', [PesananController::class, 'destroy'])->name('pesanan.destroy');
     });
 });
+
+// Endpoint API untuk praktikum deployment
+Route::get('/api/bunnies', function () {
+    return \App\Models\Bunny::all();
+});
