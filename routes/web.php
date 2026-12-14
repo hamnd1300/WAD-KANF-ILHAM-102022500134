@@ -55,9 +55,24 @@ Route::middleware('auth')->group(function () {
         Route::put('/pesanan/{id}', [PesananController::class, 'update'])->name('pesanan.update');
         Route::delete('/pesanan/{id}', [PesananController::class, 'destroy'])->name('pesanan.destroy');
     });
+<<<<<<< HEAD
 });
 
 // Endpoint API untuk praktikum deployment
 Route::get('/api/bunnies', function () {
     return \App\Models\Bunny::all();
+=======
+<<<<<<< HEAD
+});
+
+Route::get('/api/pelanggan', function () {
+    return \App\Models\Pelanggan::all();
+=======
+
+});
+
+Route::get('/api/bahan-pembersih', function () {
+    return \App\Models\BahanPembersih::all();
+>>>>>>> ae60a86bc064d1e9402854f14a2429bb9a0930ad
+>>>>>>> ed0bc2256713719cca68e752c2ccc21d91c35c7e
 });
